@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    { "id": "Dylan", "group": 1 },
+    { "id": "Emily", "group": 1 },
+    { "id": "Luke", "group": 1 },
+    { "id": "Sal", "group": 2 },
+    { "id": "Liam", "group": 2 },
+    { "id": "Wyatt", "group": 2 },
+    { "id": "Colter", "group": 2 },
+    { "id": "Allison", "group": 2 },
+    { "id": "Lilly", "group": 2 },
+    { "id": "Karl", "group": 2 },
+    { "id": "Carly", "group": 2 },
+    { "id": "Levi", "group": 2 },
+    { "id": "Lexi", "group": 2 },
+    { "id": "Milla", "group": 2 }
+  ],
+  "links": [
+    { "source": "Dylan", "target": "Emily" },
+    { "source": "Dylan", "target": "Luke" },
+    { "source": "Emily", "target": "Luke" },
+
+    { "source": "Dylan", "target": "Sal" },
+    { "source": "Dylan", "target": "Liam" },
+    { "source": "Dylan", "target": "Wyatt" },
+    { "source": "Dylan", "target": "Colter" },
+    { "source": "Dylan", "target": "Allison" },
+    { "source": "Dylan", "target": "Lilly" },
+    { "source": "Dylan", "target": "Karl" },
+    { "source": "Dylan", "target": "Carly" },
+    { "source": "Dylan", "target": "Levi" },
+    { "source": "Dylan", "target": "Lexi" },
+    { "source": "Dylan", "target": "Milla" }
+  ]
+}
